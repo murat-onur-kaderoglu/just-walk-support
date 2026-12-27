@@ -1,0 +1,18 @@
+# Just Walk: Stickman Trap
+
+> A hand-drawn notebook-paper troll platformer featuring 1,000 absurd, unpredictable levels on iOS, iPadOS, and macOS.
+
+## Key Facts
+- Title: Just Walk: Stickman Trap (localized in 12 languages including Turkish: "Sadece Yürü")
+- Developer: Murat Onur Kaderoglu (m.onurkaderoglu@gmail.com)
+- Platforms: iOS 17+, iPadOS 17+, macOS 14+
+- Pricing:
+  - iOS & iPadOS: Free to play with 20 free death lives, optional rewarded video ads to refill +20 lives, and a one-time $4.99 "Remove Ads & Unlimited Lives" Non-Consumable purchase.
+  - macOS: Paid $4.99 edition with unlimited lives and zero ads.
+- Features: 1,000 levels (5 classic intro levels + 995 shuffled absurd levels), 55 distinct arena layouts, 6 notebook paper themes, 14 unlockable hats, 10 ink colors, secret agents, snipers, giant scissors, fleeing exit doors (up to 5 escapes), 180-degree flipping pages, friendly UFO taxis, multi-touch drag pad + tap-anywhere jump on iOS, and 12 languages.
+
+## Links
+- Landing: https://murat-onur-kaderoglu.github.io/just-walk-support/
+- Support: https://murat-onur-kaderoglu.github.io/just-walk-support/support.html
+- Privacy Policy: https://murat-onur-kaderoglu.github.io/just-walk-support/privacy.html
+- Terms of Use: https://murat-onur-kaderoglu.github.io/just-walk-support/terms.html
