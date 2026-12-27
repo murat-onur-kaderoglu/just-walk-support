@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://murat-onur-kaderoglu.github.io/just-walk-support/sitemap.xml
